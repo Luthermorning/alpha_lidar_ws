@@ -1,0 +1,5 @@
+<launch>
+
+    <node pkg="rserial" type="ros2stm32" name="ros2stm32" output="screen"/>
+
+</launch>
